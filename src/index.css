@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fabrica-green: #00a859;
+  --color-fabrica-blue: #0072ce;
+  --color-fabrica-purple: #662483;
+  --color-fabrica-pink: #e3007f;
+  --color-fabrica-orange: #f26522;
+  --color-fabrica-yellow: #ffc20e;
+}
+
+@layer utilities {
+  .bg-fabrica-gradient {
+    background: linear-gradient(to right, var(--color-fabrica-green), var(--color-fabrica-blue), var(--color-fabrica-purple), var(--color-fabrica-pink), var(--color-fabrica-orange), var(--color-fabrica-yellow));
+  }
+  .text-fabrica-gradient {
+    background: linear-gradient(to right, var(--color-fabrica-green), var(--color-fabrica-blue), var(--color-fabrica-purple), var(--color-fabrica-pink), var(--color-fabrica-orange), var(--color-fabrica-yellow));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .border-fabrica-gradient {
+    border-image: linear-gradient(to right, var(--color-fabrica-green), var(--color-fabrica-blue), var(--color-fabrica-purple), var(--color-fabrica-pink), var(--color-fabrica-orange), var(--color-fabrica-yellow)) 1;
+  }
+}
